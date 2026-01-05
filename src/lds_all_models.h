@@ -30,4 +30,5 @@
 #include "LDS_LDROBOT_LD14P.h"
 #include "LDS_CAMSENSE_X1.h"
 #include "LDS_LDROBOT_LD19.h"
+#include "LDS_XWPFTB_240.h"
 //#include "LDS_HLS_LFCD2.h"
